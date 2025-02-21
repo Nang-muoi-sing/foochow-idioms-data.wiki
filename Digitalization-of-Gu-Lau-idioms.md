@@ -6,17 +6,17 @@ ___
 
 感谢参与本书电子化。除本文档外，还有分发两个文件：
 
-![两份录入必需的文件。](Digitalization%20of%20Gu%20Lau%20idioms%20%C2%B7%20MindongLabfoochow-idioms-data%20Wiki/20191117085456.png)
+![两份录入必需的文件。](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/20191117085456.png)
 
 需要做的，便是将pdf文件内分工的内容录入xlsx文件内。
 
 打开xlsx文件，会看到栏头如下：
 
-![录入表单的栏头。](Digitalization%20of%20Gu%20Lau%20idioms%20%C2%B7%20MindongLabfoochow-idioms-data%20Wiki/20191117085455.png)
+![录入表单的栏头。](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/20191117085455.png)
 
 上列项目分别对应的内容如图：
 
-![这是一条示例谚语。](Digitalization%20of%20Gu%20Lau%20idioms%20%C2%B7%20MindongLabfoochow-idioms-data%20Wiki/20191117085457.png)
+![这是一条示例谚语。](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/20191117085457.png)
 
 则按字录入：
 
@@ -30,11 +30,11 @@ ___
 
 需要注意的是，“市县”并不总是福州市。如下图，即为鼓楼区。
 
-![本谚语的市县信息为鼓楼区。](Digitalization%20of%20Gu%20Lau%20idioms%20%C2%B7%20MindongLabfoochow-idioms-data%20Wiki/20191117085459.png)
+![本谚语的市县信息为鼓楼区。](https://github.com/user-attachments/assets/3b66edd0-488b-447a-8659-f39c21dafee7)
 
 有时谚语下方没有“注解”，但是有“语解”，这时把“语解”的内容填入“注解”即可。
 
-![本谚语没有注解，但是有语解。](Digitalization%20of%20Gu%20Lau%20idioms%20%C2%B7%20MindongLabfoochow-idioms-data%20Wiki/20191117085458.png)
+![本谚语没有注解，但是有语解。](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/20191117085458.png)
 
 有时谚语序号的编排存在乱序的现象。如第55页收录了第411条至第419条谚语；但在第56页，收录的是第432条至第440条。而在第57页至第58页，则收录了第420条至第431条。这种情况下，径直按原文录入即可。
 
